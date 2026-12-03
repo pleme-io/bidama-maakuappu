@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:96344eaa9a679f31c2d5f1cd7b9e9891fc3c63c83956e1aea328e2c9c329e26f",
+  "bluefile_b3": "b3:e1356601ad127da7a724d9b9a25d55346816d4ac19d40aeb8aac381f45f3a8df",
   "manifest": {
     "schema": 1,
     "name": "bidama-maakuappu",
@@ -21,7 +21,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
